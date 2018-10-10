@@ -1,6 +1,7 @@
 ## Robot designer: Class and Module Design
 
 The overall design follows a [standard Model-View-Controller design pattern](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller), slightly extended by mediators, a command stack, and assets interactions (cf. glossary bellow).
+Source of inspiration: http://hecodes.com/2016/07/using-mvc-pattern-for-building-complex-three-js-applications/
 
 [[https://github.com/omichel/robot-designer/blob/master/docs/design/class-and-module-design.svg|alt=design]]
 
