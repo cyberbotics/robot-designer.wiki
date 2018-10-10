@@ -1,0 +1,44 @@
+Welcome to the robot-designer wiki!
+
+- [ ] Layout
+    - [x] Simple layout - *based on CSS grid and flex, directly inspired from mecabricks.com*
+    - [x] Interactive buttons
+    - [ ] Interactive drop-down buttons
+    - [ ] Interactive menus
+- [ ] Actions
+    - [ ] Implement a stack of actions
+    - [ ] Implement an undo-redo mechanism
+- [ ] Slot mechanism
+    - [ ] Drag and drop
+    - [ ] Parameters and Constraints
+- [ ] Interactions
+    - [x] Selection
+    - [x] Delete
+    - [ ] Move => Handle
+    - [ ] Rotate => Gizmo
+    - [ ] Grid-snap
+    - [ ] Node viewer
+- [ ] Library
+    - [ ] Tinkerbots objects
+- [ ] Library view
+    - [ ] Directory
+    - [ ] Search bar
+- [ ] Model
+    - [ ] Save
+    - [ ] Load
+    - [ ] Export
+    - [ ] .wbt importer
+- [ ] Rendering
+    - [ ] Stencil Shadows
+    - [ ] SSAO
+    - [ ] Bloom
+- [ ] X3D importer
+    - [x] Shape
+    - [x] Appearance - Material - Texture
+    - [ ] PBRAppearance - Textures
+    - [ ] Transform
+    - [ ] lights - *Useless in this PR*
+    - [ ] fog - *Useless in this PR*
+    - [ ] background - *Useless in this PR*
+- [ ] Build pass
+    - [ ] JS shrink => https://javascriptobfuscator.com ?
