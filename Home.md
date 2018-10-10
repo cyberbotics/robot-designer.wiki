@@ -1,5 +1,3 @@
-# SGA2: Specific Grant Agreement 2: April 1st, 2018 - March 30th, 2020
-
 ## Goal
 
 Develop a web-based robot studio where a user can graphically construct a new robot from building blocks and export the resulting robot to XML and Webots formats. The building block components are inspired from:
