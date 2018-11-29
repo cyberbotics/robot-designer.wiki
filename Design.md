@@ -1,4 +1,8 @@
-## Robot designer: Class and Module Design
+## Mockup
+
+https://app.moqups.com/axel.vonarnim@fortiss.org/XY9iUeXpzB/view/page/a9eac1d81
+
+## Class and Module Design
 
 The overall design follows a [standard Model-View-Controller design pattern](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller), slightly extended by mediators, a command stack, and assets interactions (cf. glossary bellow).
 Source of inspiration: http://hecodes.com/2016/07/using-mvc-pattern-for-building-complex-three-js-applications/
