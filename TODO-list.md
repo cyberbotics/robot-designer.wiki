@@ -1,4 +1,4 @@
-# Milestone 1
+## Milestone 1
 
 _Expected to the 4th of February._
 
@@ -43,14 +43,14 @@ _Expected to the 4th of February._
 - [ ] Build pass
     - [ ] JS shrink => https://javascriptobfuscator.com ?
 
-### Milestone 2 - Integration to NRP
+## Milestone 2 - Integration to NRP
 
 - [ ] Gazebo exporter
 - [ ] CSS for NRP based on NRP requirements (cf. mockup)
 - [ ] Simplify in prevision of the integration with the NRP toolbar
 - [ ] Simple Gazebo models of the assets
 
-# Milestone 3 - More features
+## Milestone 3 - More features
 
 - [ ] If possible, automatize the assets importation (slots, etc.)
 - [ ] Slots Parameters and Constraints
