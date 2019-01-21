@@ -1,44 +1,50 @@
-Welcome to the robot-designer wiki!
+# Milestone 1
 
-- [ ] Layout
-    - [x] Simple layout - *based on CSS grid and flex, directly inspired from mecabricks.com*
-    - [x] Interactive buttons
-    - [ ] Interactive drop-down buttons
-    - [ ] Interactive menus
-- [ ] Actions
-    - [ ] Implement a stack of actions
-    - [ ] Implement an undo-redo mechanism
-- [ ] Slot mechanism
-    - [ ] Drag and drop
-    - [ ] Parameters and Constraints
+## App features
+
+- [x] Simple layout - *based on CSS grid and flex, directly inspired from mecabricks.com*
+- [x] Drag and drop mechanism
+    - [x] Slot Anchors display
+- [x] Model-View-Controller design
+- [ ] Viewer3D
+    - [x] Reusable X3D importer
+    - [ ] Translation handles / Rotation gizmo
+    - [x] PBR support
+    - [ ] Stencil Shadows
+    - [ ] SSAO
+    - [ ] Bloom
+- [ ] Part browser
+    - [ ] Search bar
+    - [x] Filter
+- [ ] Part viewer
 - [ ] Interactions
+    - [x] Undo/Redo - Commands stack
     - [x] Selection
     - [x] Delete
     - [ ] Move => Handle
     - [ ] Rotate => Gizmo
     - [ ] Grid-snap
-    - [ ] Node viewer
-- [ ] Library
-    - [ ] Tinkerbots objects
-- [ ] Library view
-    - [ ] Directory
-    - [ ] Search bar
-- [ ] Model
     - [ ] Save
     - [ ] Load
     - [ ] Export
-    - [ ] .wbt importer
-- [ ] Rendering
-    - [ ] Stencil Shadows
-    - [ ] SSAO
-    - [ ] Bloom
+
+## Tinkerbots example
+
+- [x] Import Tinkerbots assets
+
 - [ ] X3D importer
     - [x] Shape
+    - [x] IndexedFaceSet & creaseAngle
+    - [x] Sphere
+    - [ ] Box, ... - *Useless in this milestone* 
     - [x] Appearance - Material - Texture
-    - [ ] PBRAppearance - Textures
-    - [ ] Transform
-    - [ ] lights - *Useless in this PR*
-    - [ ] fog - *Useless in this PR*
-    - [ ] background - *Useless in this PR*
+    - [x] PBRAppearance - Textures
+    - [x] Transform
+    - [ ] Lights - *Useless in this milestone*
+    - [ ] Fog - *Useless in this milestone*
+    - [ ] Background - *Useless in this milestone*
+
 - [ ] Build pass
     - [ ] JS shrink => https://javascriptobfuscator.com ?
+
+# Milestone 2
