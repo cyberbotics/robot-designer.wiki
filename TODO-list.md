@@ -35,6 +35,7 @@ _Expected to the 4th of February._
 
 - [ ] Webots exporter
 - [ ] Deploy to robotbenchmark (?)
+    - [ ] Update CSS
 
 ## Milestone #NRP_INTEGRATION
 
