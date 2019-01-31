@@ -21,9 +21,9 @@ _Expected to the 4th of February._
     - [x] Undo/Redo - Commands stack
     - [x] Selection
     - [x] Delete
-    - [ ] Move => Handle
-    - [ ] Rotate => Gizmo
-    - [ ] Grid-snap
+    - [x] Move => Handle
+    - [x] Rotate => Gizmo
+    - [x] Basic move constraints
     - [x] Save (show the model)
 - [x] Import Tinkerbots assets
 - [x] X3D importer - Minimal X3D support
