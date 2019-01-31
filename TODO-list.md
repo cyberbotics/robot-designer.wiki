@@ -1,6 +1,6 @@
 Unofficial milestones.
 
-## Milestone 1 - basic core functionality
+## Milestone #CORE
 
 _Expected to the 4th of February._
 
@@ -58,7 +58,9 @@ _Expected to the 4th of February._
     - [ ] Background (including textures)
 
 
-## Other features / ideas to be added as milestones
+## Other features / ideas
+
+To be planed...
 
 - [ ] If possible, automatize the assets importation (slots, etc.)
 - [ ] Slots Parameters and Constraints
