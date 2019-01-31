@@ -1,7 +1,10 @@
+## Milestones
+
 Unofficial milestones.
 
-## Milestone #CORE
+### Milestone #CORE
 
+_Any Tinkerbots model from their user guide can be created using the NRP robot designer._
 _Expected to the 4th of February._
 
 - [x] Simple layout _based on CSS grid and flex, directly inspired from mecabricks.com_
@@ -31,13 +34,13 @@ _Expected to the 4th of February._
     - [x] PBRAppearance - Textures
     - [x] Transform
 
-## Milestone #WEBOTS_EXPORTER
+### Milestone #WEBOTS_EXPORTER
 
 - [ ] Webots exporter
 - [ ] Deploy to robotbenchmark (?)
     - [ ] Update CSS
 
-## Milestone #NRP_INTEGRATION
+### Milestone #NRP_INTEGRATION
 
 - [ ] Gazebo exporter
 - [ ] Build pass
@@ -46,7 +49,7 @@ _Expected to the 4th of February._
 - [ ] Simplify in prevision of the integration with the NRP toolbar
 - [ ] Simple Gazebo models of the assets
 
-## Milestone #WEBOTS_JS
+### Milestone #WEBOTS_JS
 
 - [ ] Replace X3Dom by THREEjs + x3d.js
 - [ ] ~~Stencil Shadows~~ Textured Shadows
@@ -59,12 +62,31 @@ _Expected to the 4th of February._
     - [ ] Background (including textures)
 
 
+### Milestone #CONSTRAINTS
+
+To go further, better slots parameters to define constraints should be added/designed.
+
+1. Avoid to add a robot part in an obstructed area
+
+    _THREEjs AABBs or a JS collision library could be used to reject robot part insertions in obstructed areas, before to be added to the model._
+
+2. Slots Parameters and Constraints
+
+    _Some work has been done on the slots parameters, but it's currently only on the robot designer part. It would be good to back port this to Webots._
+
+3. Multiple slots
+
+    _On an axle, one can add at much slots as wanted. This is currently not supported in Webots or NRP robot designer._
+
+4. Revertible slots
+
+    _The Webots Slots are currently defined as a tree having a root slot type and a set of transformed and typed open slots. This is sometimes not sufficient enough to guarantee the building of some model. Typically, for the CubieMaleCube, its root slot type could be "male OR female lego cross slot"._
+
+
 ## Other features / ideas
 
 To be planed...
 
 - [ ] If possible, automatize the assets importation (slots, etc.)
-- [ ] Slots Parameters and Constraints
-- [ ] Part rejection mechanism (based on THREE.js AABB?)
 - [ ] Other assets MBot, etc.
 - [ ] Part search
