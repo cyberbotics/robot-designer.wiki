@@ -17,7 +17,7 @@ _Expected to the 4th of February._
     - [x] Snap
     - [x] Ghost
 - [x] Model-View-Controller design
-- [ ] Interactions
+- [x] Interactions
     - [x] Undo/Redo - Commands stack
     - [x] Selection
     - [x] Delete
