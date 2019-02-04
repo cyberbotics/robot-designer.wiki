@@ -38,15 +38,6 @@ _Expected to the 4th of February._
 
 - [ ] Webots exporter
 
-### Milestone #NRP_INTEGRATION
-
-- [ ] Gazebo exporter
-- [ ] Build pass
-    - [ ] JS shrink => https://javascriptobfuscator.com ?
-- [ ] CSS for NRP based on NRP requirements (cf. mockup)
-- [ ] Simplify in prevision of the integration with the NRP toolbar
-- [ ] Simple Gazebo models of the assets
-
 ### Milestone #WEBOTS_JS
 
 - [ ] Replace X3Dom by THREEjs + x3d.js
@@ -59,6 +50,14 @@ _Expected to the 4th of February._
     - [ ] Fog
     - [ ] Background (including textures)
 
+### Milestone #NRP_INTEGRATION
+
+- [ ] Gazebo exporter
+- [ ] Build pass
+    - [ ] JS shrink => https://javascriptobfuscator.com ?
+- [ ] CSS for NRP based on NRP requirements (cf. mockup)
+- [ ] Simplify in prevision of the integration with the NRP toolbar
+- [ ] Simple Gazebo models of the assets
 
 ### Milestone #CONSTRAINTS
 
