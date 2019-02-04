@@ -37,8 +37,6 @@ _Expected to the 4th of February._
 ### Milestone #WEBOTS_EXPORTER
 
 - [ ] Webots exporter
-- [ ] Deploy to robotbenchmark (?)
-    - [ ] Update CSS
 
 ### Milestone #NRP_INTEGRATION
 
@@ -87,6 +85,8 @@ To go further, better slots parameters to define constraints should be added/des
 
 To be planed...
 
+- [ ] Deploy to robotbenchmark (?)
+    - [ ] Update CSS
 - [ ] If possible, automatize the assets importation (slots, etc.)
 - [ ] Other assets MBot, etc.
 - [ ] Part search
