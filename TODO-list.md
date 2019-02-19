@@ -74,6 +74,7 @@ To go further, better slots parameters to define constraints should be added/des
 
     _The Webots Slots are currently defined as a tree having a root slot type and a set of transformed and typed open slots. This is sometimes not sufficient enough to guarantee the building of some model. Typically, for the CubieMaleCube, its root slot type could be "male OR female lego cross slot"._
 
+### Milestone #MROBOT
 
 ### Milestone #NRP_INTEGRATION
 
