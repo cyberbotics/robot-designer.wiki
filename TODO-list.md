@@ -1,6 +1,6 @@
 ## Milestones
 
-Unofficial milestones.
+Unofficial and **PRIVATE** milestones.
 
 ### Milestone #CORE
 
@@ -50,14 +50,9 @@ _Expected to the 4th of February._
     - [ ] Fog
     - [ ] Background (including textures)
 
-### Milestone #NRP_INTEGRATION
+### Milestone #USABILITY
 
-- [ ] Gazebo exporter
-- [ ] Build pass
-    - [ ] JS shrink => https://javascriptobfuscator.com ?
-- [ ] CSS for NRP based on NRP requirements (cf. mockup)
-- [ ] Simplify in prevision of the integration with the NRP toolbar
-- [ ] Simple Gazebo models of the assets
+Now that all the functionality is working, improve the interface to make it more user-friendly (for example adding shortcuts, copy/paste, showing assets names, etc.).
 
 ### Milestone #CONSTRAINTS
 
@@ -79,6 +74,15 @@ To go further, better slots parameters to define constraints should be added/des
 
     _The Webots Slots are currently defined as a tree having a root slot type and a set of transformed and typed open slots. This is sometimes not sufficient enough to guarantee the building of some model. Typically, for the CubieMaleCube, its root slot type could be "male OR female lego cross slot"._
 
+
+### Milestone #NRP_INTEGRATION
+
+- [ ] Gazebo exporter
+- [ ] Build pass
+    - [ ] JS shrink => https://javascriptobfuscator.com ?
+- [ ] CSS for NRP based on NRP requirements (cf. mockup)
+- [ ] Simplify in prevision of the integration with the NRP toolbar
+- [ ] Simple Gazebo models of the assets
 
 ## Other features / ideas
 
