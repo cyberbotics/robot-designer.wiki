@@ -41,14 +41,14 @@ _Expected to the 4th of February._
 ### Milestone #WEBOTS_JS
 
 - [ ] Replace X3Dom by THREEjs + x3d.js
-- [ ] ~~Stencil Shadows~~ Textured Shadows
-- [ ] SSAO 
-- [ ] Bloom
 - [ ] X3D importer - Complete X3D support
     - [ ] Other Geometric Primitives: Box, ...
     - [ ] Lights
     - [ ] Fog
     - [ ] Background (including textures)
+- [ ] SSAO 
+- [ ] ~~Stencil Shadows~~ Textured Shadows
+- [ ] Bloom
 
 ### Milestone #USABILITY
 
