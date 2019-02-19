@@ -36,7 +36,7 @@ _Expected to the 4th of February._
 
 ### Milestone #WEBOTS_EXPORTER
 
-- [ ] Webots exporter
+- [x] Webots exporter
 
 ### Milestone #WEBOTS_JS
 
