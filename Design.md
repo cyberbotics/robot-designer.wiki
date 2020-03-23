@@ -16,4 +16,4 @@ Source of inspiration: http://hecodes.com/2016/07/using-mvc-pattern-for-building
 - **Mediator**: A mediator is responsible in listening the model modification and apply any change on the corresponding ThreeJS objects and HTML DOM.
 - **Part**: A part is an object added to the robot container - *equivalent to the Webots PROTO instance*
 - **Robot**: The main container, always present.
-- **Template**: Contains the description of the part parameters (is it a root node, what are its open slots, what types are accepted, are there other parameters, etc.?) - *equivalent to the Webots PROTO*
+- **Template**: Contains the description of the part parameters (is it a root node, what are its open slots, what types are accepted, are there other parameters, etc.) - *equivalent to the Webots PROTO*
