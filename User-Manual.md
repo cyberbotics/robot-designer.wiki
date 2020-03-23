@@ -3,14 +3,14 @@ With the automatic snap mechanism you simply have to drag parts at the desired p
 
 ## Toolbar
 
-* [] Export: export the modeled robot to JSON, Webots, and NRP compatible (coming soon..) format.
-* [] Undo: erase the last change done to the robot.
-* [] Redo: reverse the undo change.
-* [] Selection tool: disable the translation and rotation tools.
-* [] Translation tool: enable displaying the translation gizmo for the selected part. Note that translation constraints could be set for the slot connection of the selected part.
-* [] Rotation tool: enable displaying the rotation gizmo for the selected part. Note that rotation constraints can be set for the slot connection of the selected part.
-* [] Delete: delete the selected robot part.
-* [] Fullscreen: enter/exit full screen mode.
+* Export: export the modeled robot to JSON, Webots, and NRP compatible (coming soon..) format.
+* Undo: erase the last change done to the robot.
+* Redo: reverse the undo change.
+* Selection tool: disable the translation and rotation tools.
+* Translation tool: enable displaying the translation gizmo for the selected part. Note that translation constraints could be set for the slot connection of the selected part.
+* Rotation tool: enable displaying the rotation gizmo for the selected part. Note that rotation constraints can be set for the slot connection of the selected part.
+* Delete: delete the selected robot part.
+* Fullscreen: enter/exit full screen mode.
 
 ## Library
 
