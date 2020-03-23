@@ -51,10 +51,9 @@ Target milestones are expressed in months starting from the SGA2 start (e.g. Fir
 
 2. Validation on robotics kits
 
-    The "NRP Robot Designer" component will be validated on several real-world robotics kits, including:
+    The "NRP Robot Designer" component will be validated on a real-world robotics kit:
 
     - the "TinkerBots - Sensoric Mega Set" robotics kit (**m18**)
-    - the "makeblock - mBot" robotics kit (**m23**)
 
     The aim is to be able to create easily the demonstration setup of these kits using the "NRP Robot Designer".
 
