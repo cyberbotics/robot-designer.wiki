@@ -11,7 +11,7 @@ _Expected to the 4th of February._
     - [x] View3D
     - [x] Part browser
         - [x] Filter
-    - [ ] Part viewer
+    - [x] Part viewer
 - [x] Drag and drop mechanism to add robot parts
     - [x] Slot Anchors display
     - [x] Snap
@@ -40,7 +40,7 @@ _Expected to the 4th of February._
 
 ### Milestone #WEBOTS_JS
 
-- [ ] Replace X3Dom by THREEjs + x3d.js
+- [x] Replace X3Dom by THREEjs + x3d.js
 - [ ] X3D importer - Complete X3D support
     - [ ] Other Geometric Primitives: Box, ...
     - [ ] Lights
