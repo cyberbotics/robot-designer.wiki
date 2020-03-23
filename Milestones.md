@@ -61,6 +61,6 @@ Target milestones are expressed in months starting from the SGA2 start (e.g. Fir
 
     The documentation consists in:
 
-    - A documentation for the "NRP Robot Designer" targeting users is implemented and accessible from the "NRP Robot Designer" itself.
+    - A documentation for the "NRP Robot Designer" targeting users.
     - A technical documentation for the "NRP Robot Designer".
     - A technical documentation for the XML format describing a robot model, and an example about how to convert it to a robotics simulator.
