@@ -47,7 +47,7 @@ _Expected to the 4th of February._
     - [x] Fog
     - [x] Background (including textures)
 - [ ] SSAO 
-- [ ] ~~Stencil Shadows~~ Textured Shadows
+- [x] ~~Stencil Shadows~~ Textured Shadows
 - [x] Bloom
 
 ### Milestone #USABILITY
