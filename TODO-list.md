@@ -41,14 +41,14 @@ _Expected to the 4th of February._
 ### Milestone #WEBOTS_JS
 
 - [x] Replace X3Dom by THREEjs + x3d.js
-- [ ] X3D importer - Complete X3D support
-    - [ ] Other Geometric Primitives: Box, ...
-    - [ ] Lights
-    - [ ] Fog
-    - [ ] Background (including textures)
+- [x] X3D importer - Complete X3D support
+    - [x] Other Geometric Primitives: Box, ...
+    - [x] Lights
+    - [x] Fog
+    - [x] Background (including textures)
 - [ ] SSAO 
 - [ ] ~~Stencil Shadows~~ Textured Shadows
-- [ ] Bloom
+- [x] Bloom
 
 ### Milestone #USABILITY
 
@@ -79,15 +79,15 @@ To go further, better slots parameters to define constraints should be added/des
 ### Milestone #NRP_INTEGRATION
 
 - [ ] Gazebo exporter
-- [ ] Build pass
+- [x] Build pass
     - [ ] JS shrink => https://javascriptobfuscator.com ?
-- [ ] CSS for NRP based on NRP requirements (cf. mockup)
-- [ ] Simplify in prevision of the integration with the NRP toolbar
+- [x] CSS for NRP based on NRP requirements (cf. mockup)
+- [x] Simplify in prevision of the integration with the NRP toolbar
 - [ ] Simple Gazebo models of the assets
 
 ## Other features / ideas
 
-To be planed...
+To be planned...
 
 - [ ] Deploy to robotbenchmark (?)
     - [ ] Update CSS
